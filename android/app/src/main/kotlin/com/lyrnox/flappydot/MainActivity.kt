@@ -1,4 +1,4 @@
-package com.lyrnox.flappy_dot
+package com.lyrnox.flappydot
 
 import io.flutter.embedding.android.FlutterActivity
 
